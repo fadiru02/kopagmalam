@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-espresso: #176B46;
+  --color-latte: #1F7F55;
+  --color-cascara: #8F3224;
+  --color-jute: #7A6A4A;
+  --color-midnight: #315D84;
+
+  --color-surface: #F7F8F4;
+  --color-surface-dim: #E8EAE5;
+  --color-surface-card: #FFFFFF;
+  --color-surface-low: #EFF2ED;
+  --color-surface-high: #DDE1DA;
+  --color-on-surface: #17221B;
+  --color-on-surface-variant: #6E7A71;
+
+  --color-success: #2C9A61;
+  --color-success-soft: #E7F2EB;
+  --color-warning: #C47A1A;
+  --color-warning-soft: #FFF6E6;
+  --color-danger: #B54432;
+  --color-danger-soft: #FFF1EE;
+  --color-info: #315D84;
+  --color-info-soft: #E8EFF7;
+
+  --radius-card: 1rem;
+  --radius-control: 0.75rem;
+
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface-dim);
+  color: var(--color-on-surface);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer utilities {
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
